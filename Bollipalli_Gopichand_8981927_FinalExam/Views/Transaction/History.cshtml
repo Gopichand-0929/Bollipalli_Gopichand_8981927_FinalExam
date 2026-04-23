@@ -1,0 +1,49 @@
+﻿@model IEnumerable<Bollipalli_Gopichand_8981927_FinalExam.Models.Transaction>
+
+@{
+    ViewData["Title"] = "Transaction History";
+    var account = ViewBag.Account as Bollipalli_Gopichand_8981927_FinalExam.Models.Account;
+    decimal runningBalance = account?.Balance ?? 0;
+    var orderedTransactions = Model.OrderByDescending(t => t.TransactionDate).ToList();
+}
+
+<h2>Transaction History</h2>
+
+@if (account != null)
+{
+    <p><strong>Account Number:</strong> @account.AccountNumber</p>
+    <p><strong>Current Balance:</strong> @account.Balance.ToString("C")</p>
+}
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Description</th>
+            <th>Balance After</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in orderedTransactions)
+        {
+            <tr>
+                <td>@item.TransactionDate</td>
+                <td>@item.TransactionType</td>
+                <td>@item.Amount.ToString("C")</td>
+                <td>@item.Description</td>
+                <td>@runningBalance.ToString("C")</td>
+            </tr>
+
+            if (item.TransactionType == Bollipalli_Gopichand_8981927_FinalExam.Models.TransactionType.Deposit)
+            {
+                runningBalance -= item.Amount;
+            }
+            else
+            {
+                runningBalance += item.Amount;
+            }
+        }
+    </tbody>
+</table>

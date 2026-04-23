@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Bollipalli_Gopichand_8981927_FinalExam.Models.Account>
+
+@{
+    ViewData["Title"] = "Accounts";
+}
+
+<h2>All Accounts</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Account Number</th>
+            <th>Type</th>
+            <th>Balance</th>
+            <th>Customer</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in Model)
+        {
+            <tr>
+                <td>@account.AccountNumber</td>
+                <td>@account.AccountType</td>
+                <td>@account.Balance.ToString("C")</td>
+                <td>@account.Customer?.FirstName @account.Customer?.LastName</td>
+                <td>
+                    <a asp-controller="Account" asp-action="Details" asp-route-id="@account.AccountId" class="btn btn-info btn-sm">Details</a>
+                    <a asp-controller="Transaction" asp-action="Deposit" asp-route-accountId="@account.AccountId" class="btn btn-success btn-sm">Deposit</a>
+                    <a asp-controller="Transaction" asp-action="Withdraw" asp-route-accountId="@account.AccountId" class="btn btn-danger btn-sm">Withdraw</a>
+                    <a asp-controller="Transaction" asp-action="History" asp-route-accountId="@account.AccountId" class="btn btn-secondary btn-sm">History</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

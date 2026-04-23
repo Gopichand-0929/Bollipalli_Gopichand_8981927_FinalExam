@@ -1,0 +1,6 @@
+@Bollipalli_Gopichand_8981927_FinalExam.API_HostAddress = http://localhost:5030
+
+GET {{Bollipalli_Gopichand_8981927_FinalExam.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

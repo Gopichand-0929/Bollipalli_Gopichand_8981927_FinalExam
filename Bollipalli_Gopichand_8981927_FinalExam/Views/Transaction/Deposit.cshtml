@@ -1,0 +1,43 @@
+﻿@model Bollipalli_Gopichand_8981927_FinalExam.ViewModels.TransactionViewModel
+
+@{
+    ViewData["Title"] = "Deposit";
+}
+
+<h2>Deposit</h2>
+
+<p><strong>Account Number:</strong> @Model.AccountNumber</p>
+<p><strong>Current Balance:</strong> @Model.CurrentBalance.ToString("C")</p>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<form asp-action="Deposit" method="post">
+    <input asp-for="AccountId" type="hidden" />
+    <input asp-for="AccountNumber" type="hidden" />
+    <input asp-for="CurrentBalance" type="hidden" />
+
+    <div class="mb-3">
+        <label asp-for="Amount" class="form-label"></label>
+        <input asp-for="Amount" class="form-control" />
+        <span asp-validation-for="Amount" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <input asp-for="Description" class="form-control" />
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <button type="submit" class="btn btn-success">Submit Deposit</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bollipalli_Gopichand_8981927_FinalExam", "Bollipalli_Gopichand_8981927_FinalExam\Bollipalli_Gopichand_8981927_FinalExam.csproj", "{05A106F6-AE7E-4E51-803D-B6FDF0ACB681}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bollipalli_Gopichand_8981927_FinalExam.API", "Bollipalli_Gopichand_8981927_FinalExam.API\Bollipalli_Gopichand_8981927_FinalExam.API.csproj", "{98C084D2-1FF1-4D9D-AD3D-AF0FED4F299E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05A106F6-AE7E-4E51-803D-B6FDF0ACB681}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05A106F6-AE7E-4E51-803D-B6FDF0ACB681}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05A106F6-AE7E-4E51-803D-B6FDF0ACB681}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05A106F6-AE7E-4E51-803D-B6FDF0ACB681}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98C084D2-1FF1-4D9D-AD3D-AF0FED4F299E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98C084D2-1FF1-4D9D-AD3D-AF0FED4F299E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98C084D2-1FF1-4D9D-AD3D-AF0FED4F299E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98C084D2-1FF1-4D9D-AD3D-AF0FED4F299E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {47041D62-2946-46F8-870C-F66DA7405404}
+	EndGlobalSection
+EndGlobal
